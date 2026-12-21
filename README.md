@@ -6,3 +6,5 @@ repositories for practice GitHub
 - item 2
 
 [google] www.google.com
+
+**my reg_num is 2026-CYS-39**
